@@ -5,7 +5,7 @@
 I'm a a Java backend developer building REST APIs and microservices with Spring Boot, PostgreSQL, Docker and Kafka.
 
 I'm looking for a junior software engineer / backend developer role, and I learn fast across the stack — Angular on the frontend, Flutter for mobile.
-See my work: [abdalrahman.tech](abdalrahman.tech)
+See my work: <https://abdalrahman.tech>
 
 ## 🛠 Skills
 ![Backend Skills](https://skillicons.dev/icons?i=spring,java,maven,hibernate,postgres,mongodb,docker,git,github)
