@@ -2,9 +2,9 @@
 # Hi, I'm Abdalrahman Mosad! 👋
 
 ## 🚀 About Me
-I'm a a Java backend developer building REST APIs and microservices with Spring Boot, PostgreSQL, Docker and Kafka.
+I'm a Full-Stack developer building REST APIs and microservices with Java, Spring Boot, PostgreSQL, Docker and Kafka.
 
-I'm looking for a junior software engineer / backend developer role, and I learn fast across the stack — Angular on the frontend, Flutter for mobile.
+I'm looking for a junior software engineer / full-stack developer role, and I learn fast across the stack — Angular on the frontend, Flutter for mobile.
 See my work: <https://abdalrahman.tech>
 
 ## 🛠 Skills
